@@ -1,0 +1,8 @@
+## Wat heb ik gedaan binnen het project?
+Eerst gingen we brainstormen met de andere leden van onze groep om te kijken wat we zouden gaan maken, toen hadden we een idee voor een website gemaakt en gingen we die schetsen/uitwerken. Toen we die website hadden gemaakt hadden we besloten om het helemaal op nieuw te gaan maken en hadden we het huidige design bedacht. Ik heb vooral veel gewerkt aan het ontwerp van de site, hoe we het er uit zouden laten zien en dan ook wat stukken code geschreven. Vooral veel met achtergrond centreren en de stukken tekst. 
+
+## Wat heb ik geleerd tijdens dit project?
+Ik heb tijdens dit project geleerd hoe ik netter mijn code kan schrijven en hoe het werkt met volgordes en groepen binnen andere groepen. Ik heb een aantal nieuwe css functies geleerd en die heb ik ook kunnen gebruiken in onze website. Ook heb ik geleerd hoe het werkt met media queries om onze site responsive te maken en andere looks te geven bij andere groottes. Voor onze mario hadden we keyframes gebruikt en daar wist ik ook nog niet goed van hoe het werkte. Nu weet ik wel beter hoe het werkt en hoe ik het kan gebruiken. Ook heb ik geleerd hoe we samen kunnen werken via github desktop en in het algemeen hoe het samen een website bouwen werkt.
+
+## Slot
+Tot slot wil ik zeggen dat ik het een leuke en leerzame opdracht vond, en ook een goede opdracht om mijn klasgenoten te leren kennen. Ik ben blij met hoe het er uit is komen te zien en denk dat de rest van de groep dat ook is.
