@@ -4,9 +4,9 @@ We begonnen met het idee om een soort mystery boxes op de site maken, waarbij je
 
 De Lucky Blocks van Mario wouden we alsnog iets extra's geven dat het wel een soort "willekeurig" effect zou hebben. Dit hebben we gedaan door het zo te maken dat als je over de Lucky Blocks hovert er een gif begint af te spelen. Toen hadden we een website gemaakt, maar we kwamen al snel tot de conclusie dat we het design heel anders wouden. Toen kwamen we met het idee er echt een volledig Mario gerelateerde website van te maken. En maakte we deze 2 schetsen.
 
-![Afbeelding van WhatsApp op 2022-09-15 om 12 56 52](https://user-images.githubusercontent.com/112860052/190874272-3da4f1d4-6f40-4aa4-8195-12aecb29b97e.jpg)
+<img src="https://user-images.githubusercontent.com/112860052/190874272-3da4f1d4-6f40-4aa4-8195-12aecb29b97e.jpg" width="50%">
 
-![Afbeelding van WhatsApp op 2022-09-15 om 12 36 51](https://user-images.githubusercontent.com/112860052/190874283-e0478d3a-005f-4290-9456-5165ea552b14.jpg)
+<img src="https://user-images.githubusercontent.com/112860052/190874283-e0478d3a-005f-4290-9456-5165ea552b14.jpg" width="50%">
 
 Waarbij je op de eerste pagina gaat kiezen naar welke "team" pagina je wilt gaan, dit doe je door op de buis/Toad te klikken. Dan kom je vervolgens op de tweede pagina (de team pagina) hier kun je de op de Lucky Blocks klikken en dan ga je vervolgens naar de visite kaartjes toe van de team leden. En met de pijltjes op de buizen kan je wisselen van team pagina. Of als je op het huis icoontje klikt kom je weer terug op de eerste pagina waar je kunt kiezen tussen de verschillende teams.
 
